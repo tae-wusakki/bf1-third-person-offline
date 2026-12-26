@@ -1,0 +1,22 @@
+# Never commit game binaries, offline patches, mods cache, or secrets
+*.dll
+*.dll.off
+bf1.exe
+bf1_no_drm.exe
+bf1Trial.exe
+EAAntiCheat*
+ModData/
+Data/
+Patch/
+Update/
+BF1OfflineTrainer/
+*.fbproject
+*.fbmod
+*.log
+secrets.json
+oauth-state.json
+config.txt
+license_cache.txt
+.env
+_scratch/
+*.tmp
