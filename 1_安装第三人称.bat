@@ -9,7 +9,7 @@ set "MOD_PATCH=%MOD_ROOT%\patch"
 set "XD=%GAME_DIR%\tools\xdelta3.exe"
 
 echo ========================================================
-echo   BF1 Third Person Offline v0.1.0 - 安装脚本 (免 Frosty)
+echo   BF1 Third Person Offline v0.2.0 - 安装脚本 (免 Frosty)
 echo   基于 MSK 大佬 bf1offline 开发
 echo ========================================================
 echo.
@@ -120,7 +120,7 @@ echo       已建立 !LINK_OK! 个硬链接。
     echo [
     echo   {
     echo     "name": "BF1 Third Person Offline",
-    echo     "version": "0.1.0",
+    echo     "version": "0.2.0",
     echo     "category": "Camera",
     echo     "link": "",
     echo     "file_name": "bf1-third-person-offline"
